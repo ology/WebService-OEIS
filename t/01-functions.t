@@ -7,7 +7,10 @@ use Test::Exception;
 
 use_ok 'WebService::OEIS';
 
-lives_ok { WebService::OEIS::foo(666) }
-    'lives through foo()';
+throws_ok { oeis() }
+    qr/Too few arguments/, 'no args';
+
+lives_ok { oeis(40, 1) }
+    'lives through oeis()';
 
 done_testing();
