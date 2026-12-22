@@ -1,4 +1,6 @@
 Revision history for WebService-OEIS
 
 {{$NEXT}}
+
+0.0100 2026-12-22 10:30:37
     - Mint with Dist::Zilla.
