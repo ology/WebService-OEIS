@@ -10,7 +10,8 @@ use_ok 'WebService::OEIS';
 throws_ok { oeis() }
     qr/Too few arguments/, 'no args';
 
-lives_ok { oeis(40, 1) }
-    'lives through oeis()';
+# live testing = No
+# lives_ok { oeis(40, 1) }
+#     'lives through oeis()';
 
 done_testing();
